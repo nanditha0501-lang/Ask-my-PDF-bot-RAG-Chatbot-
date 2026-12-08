@@ -1,0 +1,8 @@
+streamlit>=1.41,<2
+python-dotenv>=1.0,<2
+langchain-core>=0.3.40,<1
+langchain-community>=0.3.19,<1
+langchain-openai>=0.3.8,<1
+langchain-text-splitters>=0.3.6,<1
+faiss-cpu>=1.10,<2
+pypdf>=5.3,<6
